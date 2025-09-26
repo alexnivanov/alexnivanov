@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @alexnivanov
-- 🌐 I'm the creator of *iDa! (Айда!)* social network: https://idamap.net
+- 🌐 I'm the creator of *iDa! (Айда!)* app: https://idamap.net
 - 📫 You can reach me by telegram: @alexnivanov
