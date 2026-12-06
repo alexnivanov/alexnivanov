@@ -1,3 +1,6 @@
 - 👋 Hi, I’m @alexnivanov
-- 🌐 I'm the creator of *iDa! (Айда!)* app: https://idamap.net
+- 🛠 I build apps where people can make this world a better place:
+  - 🗺 *iDa! (Айда!)*: an interactive map of places, events and people around you. https://idamap.net
+  - 📡 *Ether (Эфир)*: a geographic chat, from your neighborhood to the whole planet: where you are decides which channels you’re in. https://etherapp.ru
+  - ⚖️ *Vote For Truth*: arguments for and against on public questions, on TON. People vote for arguments with GRAM they can take back at any time. https://votefortruth.org · [code](https://github.com/VoteForTruth)
 - 📫 You can reach me by telegram: @alexnivanov
